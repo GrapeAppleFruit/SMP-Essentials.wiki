@@ -2,9 +2,29 @@ SMP-Essentials is the main essential for smps or just servers who want to implem
 
 #Commands
 Smp-Es for short, has many features and upcoming features.
-#OP Permission Commands
+
+
+
+
+OP Permission Commands
+
+
+
+
 /freeze - freezes the player chose
+
+
+
 /unfreeze - unfreezes the player chosen
+
+
+
 /smban - bans the player chosen
+
+
+
 /smkick - kicks the player chosen
+
+
+
 /sleep - sets time morning
